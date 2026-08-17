@@ -1,0 +1,50 @@
+{
+  "name": "sentnelops",
+  "version": "0.2.0",
+  "description": "SentnelOps Node.js SDK — identity, lifecycle, and policy for AI agents",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "sentnelops": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test \"dist-test/test/*.test.js\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-identity",
+    "mcp",
+    "policy",
+    "governance",
+    "sentnelops"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sentnelops/sentnelops-node.git"
+  },
+  "homepage": "https://platform.sentnelops.com",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
